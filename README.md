@@ -2,7 +2,7 @@
 
 AgriPredict is a transparent agricultural decision-support web application built for Indian crop planning across six districts (**Pune, Nashik, and Nagpur** in Maharashtra; **Ludhiana**, Punjab; **Indore**, Madhya Pradesh; and **Mandya**, Karnataka) and six major crops (**Wheat, Rice, Soybeans, Corn, Cotton, and Sugarcane**).
 
-## Implemented Features
+## Implemented Feature's 
 
 - **Rule-Based Yield & Cost Simulator**
   - Estimates harvest (tons/ha, quintals/acre, total farm output) using soil pH, rainfall, nitrogen, season, soil type, and irrigation rules.
